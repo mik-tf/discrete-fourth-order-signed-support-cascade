@@ -1,0 +1,8 @@
+[1] Exact Fraction KKT & N-independence at sampled N in {6, 7, 8, 10, 15, 20}: 108/108 PASS
+[2] Adversarial exact-Fraction signed vector sweep: 12000 vectors, 0 violations PASS
+  lam=9/50 : C_signed=2.6241052299 (158000/60211) > C_nonneg=2.6213464983 (60000/22889), island gain=0.105241%
+  lam=1/5  : C_signed=2.4122137405 (316/131) > C_nonneg=2.4096385542 (200/83), island gain=0.106870%
+  lam=6/25 : C_signed=2.0815767285 (9875/4744) > C_nonneg=2.0813510942 (4375/2102), island gain=0.010841%
+[3] Signed island strictly beats nonnegative relaxation on (7/40, 6/23): PASS
+[4] Small chains (N=2..6), B7 on [16/223, 4/35), and 50-digit rational endpoints: PASS
+ALL VERIFY CHECKS PASS

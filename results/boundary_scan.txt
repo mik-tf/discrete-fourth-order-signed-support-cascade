@@ -1,0 +1,9 @@
+# Adversarial Boundary-Hypothesis Scan (MT-425)
+Hypothesis boundaries tested for Theorem 1, Theorem 2, Lemma 3, Proposition 4, Proposition 5:
+  [Clamping boundary u_1=0] N=6: ramp u_k=k/N has E2=0, ||u||_1=7/2, violates E2>0
+  [Clamping boundary u_1=0] N=8: ramp u_k=k/N has E2=0, ||u||_1=9/2, violates E2>0
+  [Clamping boundary u_1=0] N=12: ramp u_k=k/N has E2=0, ||u||_1=13/2, violates E2>0
+  [Length boundary N>=6] At lam=1/5: N=5 clamped to 1/C=83/200 (C=200/83) vs N>=6 1/C=131/316 (C=316/131) => N>=6 is sharp
+  [Parameter boundary lam>=4/35] At lam=1/10: N=6 gives 1/C=569/2400 vs N>=7 B7 gives 1/C=15739/66400 (v5=-1/332<0) => 4/35 is sharp
+  [Sign boundary u>=0 vs signed] 33 sample points across (7/40, 6/23): 1/C_signed < 1/C_nonneg strictly on all 33/33 points
+STATUS: PASS

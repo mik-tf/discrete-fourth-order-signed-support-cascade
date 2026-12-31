@@ -1,0 +1,31 @@
+{
+  "title": "Discrete Fourth-Order L-infinity-L1-H2 Signed Support Cascade and Disconnected Negative Island",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/discrete-fourth-order-signed-support-cascade",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For discrete sequences u = (u_0, ..., u_N) (N &gt;= 6) clamped at u_0 = u_1 = 0, we determine the exact sharp constant and unique extremizer of the fourth-order L-infinity-l1-H2 interpolation inequality ‖u‖_inf^2 &lt;= C_N(lambda)(E_2(u) + lambda ‖u‖_1 ‖u‖_inf) across all lambda &gt;= 4/35. Unlike the second-order case governed by a maximum principle, fourth-order bending energy breaks sign preservation and drives a six-branch N-independent cascade in which a disconnected negative island {0, 1, 2} U {4} (with v_3 = 0 and v_4 &lt; 0) appears on [7/40, 6/23), reconnects on (2/13, 7/40), and vanishes at 2/13. Global optimality and uniqueness are proved analytically via a discrete Bregman-square subgradient identity; the sharp inequality, witness attainment, non-strict endpoint reduction, and open-interval island sign separation are formalized in Lean 4, with finite instances checked in zero-libm C99.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "discrete Gagliardo-Nirenberg inequality",
+    "fourth-order bending energy",
+    "discrete biharmonic operator",
+    "signed support cascade",
+    "disconnected negative island",
+    "Lean 4 formalization"
+  ],
+  "language": "eng"
+}

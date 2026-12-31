@@ -1,0 +1,9 @@
+import FourthOrderCascade
+
+#print axioms FourthOrderCascade.subgradient_nonneg
+#print axioms FourthOrderCascade.bending_bregman_identity
+#print axioms FourthOrderCascade.bending_energy_pos_of_nonzero
+#print axioms FourthOrderCascade.endpoint_shift_reduction
+#print axioms FourthOrderCascade.six_branch_exact_kkt
+#print axioms FourthOrderCascade.six_branch_attains
+#print axioms FourthOrderCascade.negative_island_strict

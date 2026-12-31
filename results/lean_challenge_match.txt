@@ -1,0 +1,7 @@
+'FourthOrderCascade._challenge_match_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade._challenge_match_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade._challenge_match_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade._challenge_match_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade._challenge_match_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade._challenge_match_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade._challenge_match_6' depends on axioms: [propext, Classical.choice, Quot.sound]

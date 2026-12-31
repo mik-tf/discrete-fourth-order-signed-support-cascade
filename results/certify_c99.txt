@@ -1,0 +1,10 @@
+SAN_FLAGS=-fsanitize=undefined,address -fno-sanitize-recover=all
+FMA=0 (objdump -d cert_O2)
+-O0 == -O2 == UBSan+ASan (sha256=84b096907406cd57bffc66be769746a2542273aa913fe475ea25bae462aa3cfc)
+Exact 6-branch KKT states verified: 114/114 PASS
+C^1 transitions verified at {4, 2/3, 6/23, 7/40, 2/13}: 5/5 PASS
+Disconnected negative island at lam=1/5: z=0, w=-7/790 (< 0) PASS
+Endpoint sharp constants C(lam): 4->1/5, 2/3->9/10, 6/23->529/272, 7/40->1280/477, 2/13->845/284, 4/35->2450/647 PASS
+CERTIFY PASS
+SELFTEST PASS: clean=1, mutants rejected=4/4
+SELFTEST PARITY PASS (-O0 == -O2 == UBSan+ASan, sha256=b145efc91992b5d01ed4460d788cf955059af05e3924e9e4a37fe59e10f44690)

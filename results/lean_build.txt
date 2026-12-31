@@ -1,0 +1,20 @@
+⚠ [18250/18258] Replayed FourthOrderCascade.Defs
+warning: FourthOrderCascade/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18258] Ran FourthOrderCascade.Defs:irArts
+warning: FourthOrderCascade/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18254/18258] Built FourthOrderCascade.Cascade (30s)
+✔ [18256/18258] Built FourthOrderCascade (7.2s)
+Build completed successfully (18258 jobs).
+'FourthOrderCascade.subgradient_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade.bending_bregman_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade.bending_energy_pos_of_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade.endpoint_shift_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade.six_branch_exact_kkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade.six_branch_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourthOrderCascade.negative_island_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== leanchecker FourthOrderCascade.Defs ===
+leanchecker FourthOrderCascade.Defs EXIT=0
+=== leanchecker FourthOrderCascade.Bregman ===
+leanchecker FourthOrderCascade.Bregman EXIT=0
+=== leanchecker FourthOrderCascade.Cascade ===
+leanchecker FourthOrderCascade.Cascade EXIT=0
