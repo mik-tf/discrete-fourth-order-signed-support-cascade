@@ -2,7 +2,7 @@
 title: "Discrete Fourth-Order L-infinity-L1-H2 Signed Support Cascade and Disconnected Negative Island"
 description: "We determine the exact sharp constant and unique six-branch signed extremizer of the discrete fourth-order L-infinity-l1-H2 cantilever inequality for N at least 6 and lambda at least 4/35, revealing a disconnected negative island on [7/40, 6/23) proved optimal via a Bregman-square KKT identity; the inequality, attainment, and island sign are formalized in Lean 4."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 26D10 (primary); 39A12, 46E35, 49K21 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837438](https://doi.org/10.5281/zenodo.25837438). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -363,7 +363,7 @@ bash code/run_c99.sh
 cd lean && lake build && lake env lean AxiomsCheck.lean
 ```
 
-The C99 certifier was verified byte-identical across `-O0`, `-O2`, and `-fsanitize=undefined,address` on GCC 15.2.0 and GCC 13.3.0 with `FMA=0`. The code and data are archived at https://github.com/mik-tf/discrete-fourth-order-signed-support-cascade; the archived DOI is added in version 1.0.1.
+The C99 certifier was verified byte-identical across `-O0`, `-O2`, and `-fsanitize=undefined,address` on GCC 15.2.0 and GCC 13.3.0 with `FMA=0`. The code and data are archived at https://github.com/mik-tf/discrete-fourth-order-signed-support-cascade (DOI: 10.5281/zenodo.25837438).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837438.svg)](https://doi.org/10.5281/zenodo.25837438)
+
+Archived at [doi:10.5281/zenodo.25837438](https://doi.org/10.5281/zenodo.25837438).
 
 For real sequences `u = (u_0, ..., u_N)` (`N >= 6`) satisfying the cantilever clamping condition `u_0 = u_1 = 0`, this research paper establishes the exact sharp constant `C_N(lambda)` and unique extremizer (up to sign and nonzero scaling) of the scale-invariant fourth-order interpolation inequality `||u||_inf^2 <= C_N(lambda)(E_2(u) + lambda ||u||_1 ||u||_inf)` for all `lambda >= 4/35`, where `E_2(u) = sum_{k=1}^{N-1} (u_{k+1} - 2 u_k + u_{k-1})^2`.
 
@@ -41,7 +45,7 @@ The Lean 4 proof library (`lean/FourthOrderCascade/`, audited via the statement-
 
 ## Cite as
 
-Michaël Perreault, *Discrete Fourth-Order L-infinity-L1-H2 Signed Support Cascade and Disconnected Negative Island*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Discrete Fourth-Order L-infinity-L1-H2 Signed Support Cascade and Disconnected Negative Island*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
